@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usuarios y Conductores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>👥 Gestión de Usuarios y Conductores</h1>
+
+  <nav>
+    <a href="index.html">🏠 Ir a Viajes y Pagos</a>
+  </nav>
+
+  <section>
+    <h2>Registrar Usuario</h2>
+    <form id="user-form">
+      <input type="text" id="user-name" placeholder="Nombre" required>
+      <input type="email" id="user-email" placeholder="Correo" required>
+      <button type="submit">Agregar Usuario</button>
+    </form>
+    <div id="users-list"></div>
+  </section>
+
+  <section>
+    <h2>Registrar Conductor</h2>
+    <form id="driver-form">
+      <input type="text" id="driver-name" placeholder="Nombre" required>
+      <input type="text" id="driver-vehicle" placeholder="Vehículo" required>
+      <button type="submit">Agregar Conductor</button>
+    </form>
+    <div id="drivers-list"></div>
+  </section>
+
+  <script src="users.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transport App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚗 Gestión de Viajes y Pagos</h1>
+
+  <nav>
+    <a href="users.html">👥 Ir a Usuarios y Conductores</a>
+  </nav>
+
+  <section>
+    <h2>Registrar Viaje</h2>
+    <form id="ride-form">
+      <input type="text" id="origin" placeholder="Origen" required>
+      <input type="text" id="destination" placeholder="Destino" required>
+
+      <select id="passenger-select" required>
+        <option value="">Seleccionar Usuario</option>
+      </select>
+
+      <select id="driver-select" required>
+        <option value="">Seleccionar Conductor</option>
+      </select>
+
+      <button type="submit">Registrar Viaje</button>
+    </form>
+    <div id="rides-list"></div>
+  </section>
+
+  <section>
+    <h2>Registrar Pago</h2>
+    <form id="payment-form">
+      <select id="ride-select" required>
+        <option value="">Seleccionar Viaje</option>
+      </select>
+      <input type="number" id="amount" placeholder="Monto" required>
+      <input type="text" id="method" placeholder="Método de Pago (efectivo, tarjeta...)" required>
+      <button type="submit">Registrar Pago</button>
+    </form>
+    <div id="payments-list"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
